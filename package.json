@@ -18,12 +18,12 @@
   "license": "0BSD",
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.23.0",
-    "@cloudflare/workers-types": "^5.20261103.1",
-    "@playwright/test": "^1.64.1",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@playwright/test": "^1.66.1",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12",
-    "wrangler": "^4.157.0"
+    "wrangler": "^4.176.2"
   },
   "dependencies": {
     "@codemirror/autocomplete": "^6.20.4",
